@@ -34,7 +34,9 @@ Training configuration
 - Train/test split: 70% / 30%, preserving chronological order
 The MinMaxScaler is fitted on the training closing prices and then applied to the test-period inputs. Predictions are inverse-transformed to the original price scale before calculating the reported error metrics.
 
-# Repository Structure
+## Repository Structure
+
+```text
 LSTM-Stock-Price-Prediction/
 │
 ├── README.md
@@ -43,8 +45,8 @@ LSTM-Stock-Price-Prediction/
 └── stock_price_prediction.ipynb
 
 # Evaluation
-The notebook evaluates the predictions against the actual test-period closing prices using MAE and RMSE metrics.
-The obtained values in this project are MAE - 12.7153 and RMSE - 15.0580.
+- The notebook evaluates the predictions against the actual test-period closing prices using MAE and RMSE metrics.
+- The obtained values in this project are MAE - 12.7153 and RMSE - 15.0580.
 
 # Limitations
 - The model uses only historical closing prices; it does not include technical indicators, news, company fundamentals, or broader market information as model inputs.
