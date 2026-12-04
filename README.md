@@ -43,7 +43,7 @@ LSTM-Stock-Price-Prediction/
 ├── nvda.csv
 ├── stock_model.h5
 └── stock_price_prediction.ipynb
-
+```
 # Evaluation
 - The notebook evaluates the predictions against the actual test-period closing prices using MAE and RMSE metrics.
 - The obtained values in this project are MAE - 12.7153 and RMSE - 15.0580.
