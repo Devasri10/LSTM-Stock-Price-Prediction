@@ -3,16 +3,16 @@ A time-series forecasting project that uses a Long Short-Term Memory (LSTM) neur
 The project is implemented in a Jupyter Notebook using Python, yfinance, Pandas, NumPy, Matplotlib, Plotly, scikit-learn, and TensorFlow/Keras.
 
 ## Project Overview
-1.Downloads historical NVIDIA stock data using yfinance.
-2.Explores and visualizes the stock data.
-3.Calculates moving averages and exponential moving averages.
-4.Uses the daily closing price as the prediction target.
-5.Scales the data with MinMaxScaler.
-6.Creates input sequences containing the previous 50 trading observations.
-7.Trains a multi-layer LSTM model.
-8.Generates predictions for the test period.
-9.Evaluates predictions using MAE and RMSE.
-10.Saves the trained model as stock_model.h5.
+1. Downloads historical NVIDIA stock data using yfinance.
+2. Explores and visualizes the stock data.
+3. Calculates moving averages and exponential moving averages.
+4. Uses the daily closing price as the prediction target.
+5. Scales the data with MinMaxScaler.
+6. Creates input sequences containing the previous 50 trading observations.
+7. Trains a multi-layer LSTM model.
+8. Generates predictions for the test period.
+9. Evaluates predictions using MAE and RMSE.
+10. Saves the trained model as stock_model.h5.
 
 # Dataset
 - Company: NVIDIA Corporation
