@@ -2,7 +2,7 @@
 A time-series forecasting project that uses a Long Short-Term Memory (LSTM) neural network to learn patterns in NVIDIA (NVDA) historical closing prices and estimate subsequent closing prices.
 The project is implemented in a Jupyter Notebook using Python, yfinance, Pandas, NumPy, Matplotlib, Plotly, scikit-learn, and TensorFlow/Keras.
 
-# Project Overview
+## Project Overview
 1.Downloads historical NVIDIA stock data using yfinance.
 2.Explores and visualizes the stock data.
 3.Calculates moving averages and exponential moving averages.
